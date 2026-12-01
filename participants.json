@@ -1,0 +1,8 @@
+{
+  "group": {
+    "Description": "Upstream TwoGroup folder: control or stress (grouped by salivary alpha-amylase per the paper)"
+  },
+  "stress_subgroup": {
+    "Description": "Upstream ThreeGroup folder (control/eustress/distress) containing a byte-identical copy of this participant's files; n/a if not in ThreeGroup"
+  }
+}

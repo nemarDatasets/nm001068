@@ -1,0 +1,13 @@
+{
+  "TaskName": "imagetarget",
+  "SamplingFrequency": 8.138021,
+  "NIRSChannelCount": 30,
+  "NIRSSourceOptodeCount": 15,
+  "NIRSDetectorOptodeCount": 15,
+  "PowerLineFrequency": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 1369.866,
+  "Manufacturer": "OBELAB",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

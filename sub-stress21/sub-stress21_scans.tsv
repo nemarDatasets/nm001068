@@ -1,0 +1,3 @@
+filename	acq_time	time_of_first_sample_s	upstream_file
+nirs/sub-stress21_task-imagetarget_run-1_nirs.snirf	n/a	0.24576	TwoGroup/stress/subject 21/stress_subject 21_1.xlsx
+nirs/sub-stress21_task-imagetarget_run-2_nirs.snirf	n/a	0.24576	TwoGroup/stress/subject 21/stress_subject 21_2.xlsx

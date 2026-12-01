@@ -1,0 +1,5 @@
+1.0.0 2026-11-29
+  - xlsx sheets D780/D850 converted to SNIRF; values unchanged.
+  - events.tsv from the Marker column (onset = time of the non-zero marker sample, duration 0, trial_type = marker value).
+  - Sheet1 (export metadata: export path, operator name field and date), Short_ch (short-separation channels ch16-ch21) and Add_info (accelerometer/gyroscope/magnetometer/battery) are not converted.
+  - ThreeGroup folder not converted: every file is a byte-identical copy of a TwoGroup file (mapping kept in participants.tsv stress_subgroup).

@@ -1,0 +1,30 @@
+{
+  "Name": "Biomarker of Lateralization Index for Stress Calculated from Hemodynamic Responses of fNIRS for Subdividing between Eustress and Distress",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "SuJin Bak",
+    "Jaeyoung Shin",
+    "Jichai Jeong"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.21227/58s2-ma30",
+      "DOI": "doi:10.21227/58s2-ma30"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3390/bios12010033"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework fNIRS intake round 3 (claude-fnirs-intake5)",
+      "Description": "Format conversion of the NIRSIT Lite xlsx exports (sheets D780 and D850, channels ch1-ch15) to SNIRF; values unchanged; Marker column written as events."
+    }
+  ],
+  "EthicsApprovals": [
+    "The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Institutional Review Board of Korea University (End-2021-0018, 3 March 2021). Informed consent was obtained from all subjects involved in the study, as described in Section 2."
+  ]
+}

@@ -1,0 +1,3 @@
+filename	acq_time	time_of_first_sample_s	upstream_file
+nirs/sub-control17_task-imagetarget_run-1_nirs.snirf	n/a	0.24576	TwoGroup/control/subject 17/control_subject 17_1.xlsx
+nirs/sub-control17_task-imagetarget_run-2_nirs.snirf	n/a	0.24576	TwoGroup/control/subject 17/control_subject 17_2.xlsx
