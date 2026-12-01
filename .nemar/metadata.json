@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "SuJin Bak": {
+      "orcid": "0000-0001-6917-5560",
+      "affiliations": [
+        {
+          "name": "Korea University"
+        }
+      ]
+    },
+    "Jaeyoung Shin": {},
+    "Jichai Jeong": {
+      "orcid": "0000-0003-0225-8534",
+      "affiliations": [
+        {
+          "name": "Korea University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21227/58s2-ma30",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/bios12010033",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001068",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001068",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Biomarker of Lateralization Index for Stress Calculated from Hemodynamic Responses of fNIRS for Subdividing between Eustress and Distress",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "243 MB (89 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 44 participants (22 control, 22 stressed, as determined by salivary alpha-amylase) performing an image-target task in two counterbalanced sessions. The dataset supports the derivation of a laterality index of hemodynamic responses to distinguish eustress from distress. It is provided as a BIDS-NIRS conversion in SNIRF format with event markers.",
+  "methods_description": "Data were acquired with an OBELAB NIRSIT Lite system (780/850 nm, 15 channels, 5 sources and 7 detectors, 25 mm separation) over the prefrontal cortex. Each participant completed two counterbalanced sessions of an image-target task. Stress status was determined by salivary alpha-amylase. Raw light intensity was exported from xlsx files and converted to SNIRF, with markers written as events.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "stress"
+    },
+    {
+      "term": "eustress"
+    },
+    {
+      "term": "distress"
+    },
+    {
+      "term": "laterality index"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "hemodynamic response"
+    }
+  ],
+  "source_hash": "0964dff188c917ef47366a53c40c8e954c6b3cdd32a48db56987dd657c831ec0"
+}
