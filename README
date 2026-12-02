@@ -12,7 +12,7 @@ This BIDS-NIRS conversion holds 88 recording(s) from 44 participant label(s). Da
 - Raw light intensity per channel and wavelength as exported by the NIRSIT Lite analysis tool (arbitrary units). Time axis from the export's Time column, shifted to start at 0 (original first-sample time in scans.tsv).
 - participants.tsv: group = upstream TwoGroup folder (control/stress); stress_subgroup = the ThreeGroup folder (control/eustress/distress) whose byte-identical file this participant appears under, n/a if not in ThreeGroup (the release's ThreeGroup files are all copies of TwoGroup files, so they are not converted twice).
 
-## What was changed in conversion
+## Conversion
 - xlsx sheets D780/D850 converted to SNIRF; values unchanged.
 - events.tsv from the Marker column (onset = time of the non-zero marker sample, duration 0, trial_type = marker value).
 
@@ -35,9 +35,9 @@ SuJin Bak, Jaeyoung Shin, Jichai Jeong. "Biomarker of Lateralization Index for S
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matches the source IEEE DataPort record https://doi.org/10.21227/58s2-ma30, released under Creative Commons Attribution 4.0 International).
 - Ethics approvals recorded in dataset_description.json: The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Institutional Review Board of Korea University (End-2021-0018, 3 March 2021). Informed consent was obtained from all subjects involved in the study, as described in Section 2..
 
 ## At a glance
 
-- 44 participant(s); 88 SNIRF recording(s); task(s): imagetarget; device (sidecar): OBELAB; sampling 8.138021 Hz (conversion is signal-identical; details in Conversion below).
+- 44 participant(s); 88 SNIRF recording(s); task(s): imagetarget; device (sidecar): OBELAB; sampling 8.138021 Hz (conversion is signal-identical; details in Conversion above).

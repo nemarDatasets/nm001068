@@ -1,7 +1,7 @@
 {
   "Name": "Biomarker of Lateralization Index for Stress Calculated from Hemodynamic Responses of fNIRS for Subdividing between Eustress and Distress",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
