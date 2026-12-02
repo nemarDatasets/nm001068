@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Biomarker of Lateralization Index for Stress Calculated from Hemodynamic Responses of fNIRS for Subdividing between Eustress and Distress",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 44 participants (22 control, 22 stress, as classified by salivary alpha-amylase) performing an image-target task in two counterbalanced sessions. The dataset supports investigation of a hemodynamic laterality index as a biomarker for subdividing stress into eustress and distress. It is a signal-identical BIDS conversion of the original IEEE DataPort release.",
-  "methods_description": "Data were acquired with an OBELAB NIRSIT Lite system (780/850 nm, 15 channels, 5 sources and 7 detectors, 25 mm separation) over the prefrontal cortex during an image-target task, with two counterbalanced sessions per participant. Raw light intensity exports (xlsx) were converted to SNIRF, with markers written as events.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 44 participants (22 control, 22 stress, defined by salivary alpha-amylase) performing an image-target task in two counterbalanced sessions. The data support the calculation of a hemodynamic laterality index as a biomarker for subdividing stress into eustress and distress. This BIDS-NIRS release is a signal-identical conversion of the original IEEE DataPort deposit, with raw light intensity at 780 and 850 nm across 15 channels.",
+  "methods_description": "Recordings were acquired with an OBELAB NIRSIT Lite device (780/850 nm, 15 channels, 5 sources and 7 detectors, 25 mm separation) over the prefrontal cortex at about 8.14 Hz. Each participant completed two counterbalanced sessions of an image-target task, with markers stored as events. Original xlsx exports were converted to SNIRF without changing values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,5 +83,5 @@
     ".snirf",
     ".tsv"
   ],
-  "source_hash": "1faac15a73ba145b6952a33ad7121b840bafc884d75bbec68046e8a32fd19797"
+  "source_hash": "5ba8c937e3632cc69bcb07d47cde06d804d8bd8ea82d7fbbbbe2266831ce7102"
 }
