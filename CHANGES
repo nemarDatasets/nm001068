@@ -1,3 +1,11 @@
+1.0.1 2026-12-02
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: HowToAcknowledge citation.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-11-29
   - xlsx sheets D780/D850 converted to SNIRF; values unchanged.
   - events.tsv from the Marker column (onset = time of the non-zero marker sample, duration 0, trial_type = marker value).

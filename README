@@ -28,3 +28,16 @@ The SNIRF files open with mne.io.read_raw_snirf as fnirs_cw_amplitude channels; 
 Ethics statement, verbatim from Bak, Shin & Jeong (2022) Biosensors 12(1):33, doi:10.3390/bios12010033 (PMC8773747), Institutional Review Board and Informed Consent Statements; same 44 participants (22 control, 22 stress; 11 per eustress/distress/control subgroup) and same task as the release's Documentation.pdf:
 
 > The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Institutional Review Board of Korea University (End-2021-0018, 3 March 2021). Informed consent was obtained from all subjects involved in the study, as described in Section 2.
+
+## Citation and contact
+
+SuJin Bak, Jaeyoung Shin, Jichai Jeong. "Biomarker of Lateralization Index for Stress Calculated from Hemodynamic Responses of fNIRS for Subdividing between Eustress and Distress". https://doi.org/10.21227/58s2-ma30. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Institutional Review Board of Korea University (End-2021-0018, 3 March 2021). Informed consent was obtained from all subjects involved in the study, as described in Section 2..
+
+## At a glance
+
+- 44 participant(s); 88 SNIRF recording(s); task(s): imagetarget; device (sidecar): OBELAB; sampling 8.138021 Hz (conversion is signal-identical; details in Conversion below).
