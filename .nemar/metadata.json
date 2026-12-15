@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Biomarker of Lateralization Index for Stress Calculated from Hemodynamic Responses of fNIRS for Subdividing between Eustress and Distress",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 44 participants (22 control, 22 stress, defined by salivary alpha-amylase) performing an image-target task in two counterbalanced sessions. The data support the calculation of a hemodynamic laterality index as a biomarker for subdividing stress into eustress and distress. This BIDS-NIRS release is a signal-identical conversion of the original IEEE DataPort deposit, with raw light intensity at 780 and 850 nm across 15 channels.",
-  "methods_description": "Recordings were acquired with an OBELAB NIRSIT Lite device (780/850 nm, 15 channels, 5 sources and 7 detectors, 25 mm separation) over the prefrontal cortex at about 8.14 Hz. Each participant completed two counterbalanced sessions of an image-target task, with markers stored as events. Original xlsx exports were converted to SNIRF without changing values.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 44 participants (22 control, 22 stress, grouped by salivary alpha-amylase) performing an image-target task across two counterbalanced sessions. The dataset supports the derivation of a laterality index of hemodynamic responses to separate eustress from distress. It is a BIDS-NIRS (SNIRF) conversion of the original IEEE DataPort release.",
+  "methods_description": "Recordings used an OBELAB NIRSIT Lite system (780/850 nm, 15 channels, 5 sources and 7 detectors, 25 mm separation, about 8.14 Hz sampling) over the prefrontal cortex. Each participant completed two counterbalanced sessions of an image-target task. Raw light intensities were exported from xlsx files and converted to SNIRF, with event markers written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,8 +80,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "5ba8c937e3632cc69bcb07d47cde06d804d8bd8ea82d7fbbbbe2266831ce7102"
+  "source_hash": "bd7f5f4578926cc42ca849ac9b14664c88b9d7035ed633337802219303b1988b"
 }
