@@ -27,5 +27,6 @@
   "EthicsApprovals": [
     "The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Institutional Review Board of Korea University (End-2021-0018, 3 March 2021). Informed consent was obtained from all subjects involved in the study, as described in Section 2."
   ],
-  "HowToAcknowledge": "Please cite SuJin Bak, Jaeyoung Shin, Jichai Jeong. \"Biomarker of Lateralization Index for Stress Calculated from Hemodynamic Responses of fNIRS for Subdividing between Eustress and Distress\". https://doi.org/10.21227/58s2-ma30, and this NEMAR deposit."
+  "HowToAcknowledge": "Please cite SuJin Bak, Jaeyoung Shin, Jichai Jeong. \"Biomarker of Lateralization Index for Stress Calculated from Hemodynamic Responses of fNIRS for Subdividing between Eustress and Distress\". https://doi.org/10.21227/58s2-ma30, and this NEMAR deposit.",
+  "DatasetDOI": "10.82901/nemar.nm001068"
 }
